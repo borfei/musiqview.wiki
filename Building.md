@@ -1,5 +1,3 @@
-# Building
-
 ## Android Studio
 It's the same way as you build a project using Android Studio, no steps needed.
 
